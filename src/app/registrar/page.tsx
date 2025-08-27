@@ -63,7 +63,7 @@ export default function Registrar() {
         />
 
         {/* Withdrawal Button */}
-        <Link href="/sacar" className="w-full bg-white text-black font-bold py-4 rounded-full mb-6">
+        <Link href="/sacar" className="w-full bg-green-600 text-white font-bold px-4 flex justify-center rounded-full mb-6">
           REALIZAR SAQUE
         </Link>
 
